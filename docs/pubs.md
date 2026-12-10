@@ -4,6 +4,8 @@
 - <ins>M.O. Pun</ins> and <ins>X. Zhang</ins>, Eds. *Multimodal Remote Sensing Fusion and Classification: Algorithms and Applications*, Elsevier, Earth Observation Series, September 2026, 405 pages, ISBN: 978-0-443-29152-4. [[Elsevier Link]](https://shop.elsevier.com/books/multimodal-remote-sensing-fusion-and-classification/pun/978-0-443-29152-4)
 
 ## **Journal Papers (Since 2022)**
+### 2027
+- <ins>F. Zhou</ins>, <ins>Q. Wu</ins>, C. Adam, <ins>G. Niu</ins>, E. Unda-Sanzana and <ins>M.O. Pun</ins>, "Structure-Guided Multimodal Downscaling of Black Marble Nighttime Lights With SDGSAT-1 Supervision", accepted for publication in *IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing*, Dec. 2026. (JCR Q1, IF 6.3) 
 ### 2026
 - <ins>A. Pang</ins>, <ins>M. Wang</ins>, Z. Sha, W. Yue, C. Li, C.S. Chen and <ins>M.O. Pun</ins>, "Heterogeneous Vertiport Selection Optimization for On-Demand Air Taxi Services: A Deep Reinforcement Learning Approach", *IEEE Trans. on Intelligent Transportation Systems*, vol. 27, no. 9, pp. 11840-11854, Sept. 2026. (JCR Q1, IF 8.4)  [[Paper Link]](https://ieeexplore.ieee.org/document/11481610)
 - <ins>Y. Luo</ins>, M. Liu, W. Yang, <ins>Q. Wu</ins>, J. Liu, P. Ma and <ins>M.O. Pun</ins>, "Guided Diffusion-Based Image Editing for Landslide Image Synthesis in Remote Sensing Change Detection", *ISPRS Journal of Photogrammetry and Remote Sensing*, vol. 240, pp. 690-707, Aug. 2026. (JCR Q1, IF 12.9) [[Paper Link]](https://www.sciencedirect.com/science/article/pii/S0924271626003965)
