@@ -5,9 +5,9 @@ hide:
 ---
 
 # **News** { .compact-section-title }
-- **2026.12** Our recent paper on generalized cross-view geolocalization has been accepted for publication in the International Conference on Learning Representations (ICLR), San Francisco, CA, USA, April 27, 2027.
+- **2026.12** Our recent paper on generalized cross-view geolocalization has been accepted for publication in the International Conference on Learning Representations (ICLR), San Francisco, CA, USA, April 27, 2027. This year, the acceptance rate is 24%, with close to 45,000 submissions.
 - **2026.12** Our recent paper on multimodal downscaling of nighttime lights has been accepted for publication by *IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing* (JCR Q1, IF 6.3).
-- **2026.12** Three AAAI 2027 papers have been accepted, including our lab's first undergraduate first-author CCF-A paper! Congratulations to Ziyi, Hongyang, Hongrui and Ziyao! [[Link to AAAI 2027]](https://aaai.org/conference/aaai/aaai-27/)
+- **2026.12** Three AAAI 2027 papers have been accepted, including our lab's first undergraduate first-author CCF-A paper! Congratulations to Ziyi, Hongyang, Hongrui and Ziyao! This year, the acceptance rate is 13.2%, with over 42,000 submissions. 
 - **2026.11** Congratulations to Mr. Hongrui Yin on being selected to join the Nobel Class, the university’s most prestigious undergraduate program at CUHKSZ.
 - **2026.11** Dr. Maonan Wang was recognized with the University's highest honor, the 2026 Presidential Award for Outstanding Graduate Students. Maonan is the third graduate of our team to receive this prestigious award, one awardee per year for the past three consecutive years, reflecting the outstanding quality of our students.
 - **2026.10** We are delighted to welcome Dr. Xiliang Li to our team as a Postdoctoral Research Associate. Dr. Li received his PhD from Hunan University in 2026.
