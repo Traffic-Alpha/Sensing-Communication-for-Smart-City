@@ -132,42 +132,6 @@
 	</div>
 	<div style="display: flex; align-items: center; border: 1px solid #ddd; border-radius: 10px; padding: 20px; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); width: 48%;">
 	<div style="flex-shrink: 0;">
-	<img src="../assets/images/members/MaDing.jpg" alt="Profile Picture" style="width: 150px; height: 150px; border-radius: 50%; object-fit: contain; object-position: top; margin-right: 20px;">
-	</div>
-	<div>
-	<div style="font-weight: bold;"><a href="https://scholar.google.com/citations?user=V_abVbEAAAAJ&hl=en&oi=sra" target="_self">MA Ding</a></div>
-	<div style="font-weight: bold;">M.Phil. Student</div>
-	<div> 本科毕业院校：香港中文大学（深圳）</div>
-	<div>Remote Sensing, Machine Learning</div>
-	<div>Email: <a href="mailto:119010229 [at] link.cuhk.edu.cn">119010229 [at] link.cuhk.edu.cn</a></div>
-	</div>
-	</div>
-	<div style="display: flex; align-items: center; border: 1px solid #ddd; border-radius: 10px; padding: 20px; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); width: 48%;">
-	<div style="flex-shrink: 0;">
-	<img src="../assets/images/members/WangSiJin.jpg" alt="Profile Picture" style="width: 150px; height: 150px; border-radius: 50%; object-fit: contain; margin-right: 20px;">
-	</div>
-	<div>
-	<div style="font-weight: bold;"><a href="" target="_self">WANG Sijin</a></div>
-	<div style="font-weight: bold;">M.Phil. Student</div>
-	<div> 本科毕业院校：东北大学（秦皇岛）</div>
-	<div>Machine learning, IoT</div>
-	<div>Email: <a href="mailto:224015101 [at] link.cuhk.edu.cn">224015101 [at] link.cuhk.edu.cn</a></div>
-	</div>
-	</div>
-	<div style="display: flex; align-items: center; border: 1px solid #ddd; border-radius: 10px; padding: 20px; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); width: 48%;">
-	<div style="flex-shrink: 0;">
-	<img src="../assets/images/members/ZhouFangbing.jpg" alt="Profile Picture" style="width: 150px; height: 150px; border-radius: 50%; object-fit: contain; margin-right: 20px;">
-	</div>
-	<div>
-	<div style="font-weight: bold;"><a href="" target="_self">ZHOU Fangbing</a></div>
-	<div style="font-weight: bold;">M.Phil. Student</div>
-	<div> 本科毕业院校：华南师范大学</div>
-	<div>Machine learning, Remote Sensing, Light pollution quantification</div>
-	<div>Email: <a href="mailto:224015083 [at] link.cuhk.edu.cn">224015083 [at] link.cuhk.edu.cn</a></div>
-	</div>
-	</div>
-	<div style="display: flex; align-items: center; border: 1px solid #ddd; border-radius: 10px; padding: 20px; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); width: 48%;">
-	<div style="flex-shrink: 0;">
 	<img src="../assets/images/members/LiSiwei.jpg" alt="Profile Picture" style="width: 150px; height: 150px; border-radius: 50%; object-fit: contain; margin-right: 20px;">
 	</div>
 	<div>
@@ -190,6 +154,7 @@
 	<div>Email: <a href="mailto:226015084 [at] link.cuhk.edu.cn">226015084 [at] link.cuhk.edu.cn</a></div>
 	</div>
 	</div>
+	<!--
 	<div style="display: flex; align-items: center; border: 1px solid #ddd; border-radius: 10px; padding: 20px; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); width: 48%;">
 	<div style="flex-shrink: 0;">
 	<img src="../assets/images/members/QiaoYuxiang.jpg" alt="Profile Picture" style="width: 150px; height: 150px; border-radius: 50%; object-fit: contain; margin-right: 20px;">
@@ -214,16 +179,22 @@
 	<div>Email: <a href="mailto:226010158 [at] link.cuhk.edu.cn">226010158 [at] link.cuhk.edu.cn</a></div>
 	</div>
 	</div>
+	-->
 	</div>
 
 ## **Undergraduate Students**
 - YIN Hongrui (ECE undergraduate student)
-- LIN Shan (ECE undergraduate student)
-- ZHONG Chenhao (ECE undergraduate student)
+- DU Ming (ECE undergraduate student)
+- Themistoklis Filippidis (ECE undergraduate student)
 - ZHAO Junyi (Visiting undergraduate student from 武汉大学)
 - ZHANG Xinyue (Visiting undergraduate student from 山东大学)
 
 ## **Alumni**
+### **2027**
+- MA Ding（本科毕业院校：香港中文大学（深圳））, M.Phil. student, First Job:  Education Group
+- ZHOU Fangbing（本科毕业院校：华南师范大学）, M.Phil. student, First Job:  Entrepreneur
+- WANG Sijin（本科毕业院校：东北大学秦皇岛）, M.Phil. student, First Job: 
+
 ### **2026**
 - <a href="https://scholar.google.com/citations?user=qXgwZswAAAAJ&hl=en&oi=ao" target="_self">Dr. WU Qianqian</a>（毕业院校：本硕毕业院校：中国地质大学（武汉））, Ph.D. student, First Job: 
 - <a href="https://scholar.google.com/citations?user=BiSmGpwAAAAJ&hl=en&oi=ao" target="_self">Dr. XIE Yuejiao</a>（毕业院校：深圳大学（本科）, 香港中文大学（深圳）（硕士））, Ph.D. student, First Job: Huawei
